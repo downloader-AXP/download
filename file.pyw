@@ -24,7 +24,7 @@ from PIL import ImageGrab
 # CONFIGURATION
 # ==================================================
 
-WEBSITE = "https://downloaders-p4g5.onrender.com"
+WEBSITE = "https://cript-45cq.onrender.com"
 
 USERNAME = "xyrielly"
 PASSWORD = "BRODONTHACKME1"
